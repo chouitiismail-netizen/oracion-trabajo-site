@@ -1,25 +1,25 @@
 // Curated content configuration for homepage sections
 
 export const START_HERE_SLUGS = [
-  'oraciones-por-el-matrimonio',
-  'oracion-por-mi-matrimonio',
-  'oracion-por-mi-esposo',
-  'oracion-por-mi-esposa',
-  'oracion-para-fortalecer-el-matrimonio',
-  'oracion-por-el-amor-en-el-matrimonio',
+  'oraciones-por-el-trabajo',
+  'oracion-por-el-trabajo',
+  'oracion-antes-de-ir-al-trabajo',
+  'oracion-por-el-trabajo-diario',
+  'oracion-para-encontrar-trabajo',
+  'oracion-por-un-nuevo-empleo',
 ];
 
 export const FEATURED_SLUGS = [
-  'oracion-para-salvar-el-matrimonio',
-  'oracion-por-crisis-matrimonial',
-  'oracion-para-reconciliacion-en-el-matrimonio',
-  'oracion-para-sanar-heridas-de-pareja',
-  'oracion-para-restaurar-la-confianza',
-  'oracion-por-la-paz-en-el-hogar',
+  'oracion-para-abrir-puertas-laborales',
+  'oracion-para-prosperar-en-el-trabajo',
+  'oracion-por-estabilidad-laboral',
+  'oracion-para-trabajar-con-paz',
+  'oracion-por-bendicion-en-el-trabajo',
+  'oracion-por-sabiduria-en-el-trabajo',
 ];
 
 // Primary prayer for main CTA
-export const PRIMARY_PRAYER_SLUG = 'oraciones-por-el-matrimonio';
+export const PRIMARY_PRAYER_SLUG = 'oraciones-por-el-trabajo';
 
 // Quick action categories with icons and slugs
 export interface QuickAction {
@@ -30,20 +30,20 @@ export interface QuickAction {
 }
 
 export const QUICK_ACTIONS: QuickAction[] = [
-  { id: 'fortalecer', label: 'Fortalecer', icon: 'protection', slug: 'oracion-para-fortalecer-el-matrimonio' },
-  { id: 'comunicacion', label: 'Comunicación', icon: 'family', slug: 'oracion-para-la-comunicacion-en-pareja' },
-  { id: 'perdon', label: 'Perdón', icon: 'gratitude', slug: 'oracion-para-perdonar-en-el-matrimonio' },
-  { id: 'paz', label: 'Paz', icon: 'trust', slug: 'oracion-por-la-paz-en-el-hogar' },
-  { id: 'unidad', label: 'Unidad', icon: 'anxiety', slug: 'oracion-por-unidad-matrimonial' },
+  { id: 'nuevo-empleo', label: 'Nuevo empleo', icon: 'protection', slug: 'oracion-por-un-nuevo-empleo' },
+  { id: 'paz', label: 'Paz laboral', icon: 'trust', slug: 'oracion-para-trabajar-con-paz' },
+  { id: 'provision', label: 'Provisión', icon: 'gratitude', slug: 'oracion-por-ingresos-y-provision' },
+  { id: 'sabiduria', label: 'Sabiduría', icon: 'family', slug: 'oracion-por-sabiduria-en-el-trabajo' },
+  { id: 'desempleo', label: 'Desempleo', icon: 'anxiety', slug: 'oracion-por-el-desempleo' },
 ];
 
 // Daily verse for "Santo del día" equivalent
 export const DAILY_VERSES = [
-  { text: 'Lo que Dios unió, que no lo separe el hombre.', reference: 'Marcos 10:9' },
-  { text: 'El amor es paciente, es bondadoso. El amor no es envidioso ni jactancioso ni orgulloso.', reference: '1 Corintios 13:4' },
-  { text: 'Sobre todo, ámense los unos a los otros profundamente, porque el amor cubre multitud de pecados.', reference: '1 Pedro 4:8' },
-  { text: 'Maridos, amen a sus esposas, así como Cristo amó a la iglesia y se entregó por ella.', reference: 'Efesios 5:25' },
-  { text: 'Más valen dos que uno, porque obtienen más fruto de su esfuerzo.', reference: 'Eclesiastés 4:9' },
+  { text: 'Todo lo que hagan, háganlo de corazón, como para el Señor y no para los hombres.', reference: 'Colosenses 3:23' },
+  { text: 'Encomienda al Señor tus obras, y tus proyectos se cumplirán.', reference: 'Proverbios 16:3' },
+  { text: 'El Señor bendice el trabajo honesto y prospera la obra de tus manos.', reference: 'Proverbios 10:4' },
+  { text: 'Confía en el Señor con todo tu corazón y no te apoyes en tu propia prudencia.', reference: 'Proverbios 3:5' },
+  { text: 'Sean fuertes y valientes. No tengan miedo ni se amedrenten, porque el Señor su Dios irá con ustedes.', reference: 'Deuteronomio 31:6' },
 ];
 
 export function getDailyVerse() {

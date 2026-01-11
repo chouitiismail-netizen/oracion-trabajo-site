@@ -64,10 +64,10 @@ export default function HomeClient({ allPages }: HomeClientProps) {
     <div className="min-h-screen">
       {/* Hero Section */}
       <Hero
-        title="Oraciones por el matrimonio"
-        subtitle="Oraciones originales para fortalecer la relación, sanar heridas, recuperar la confianza y vivir el amor con Dios en el centro"
+        title="Oraciones por el trabajo"
+        subtitle="Oraciones originales para pedir guía, paz, provisión y decisiones sabias en el trabajo; para el empleo diario, el desempleo y los nuevos comienzos con Dios"
         ctaText="Comenzar a orar"
-        ctaHref={primaryPrayer ? `/${primaryPrayer.slug}` : '/oraciones-por-el-matrimonio'}
+        ctaHref={primaryPrayer ? `/${primaryPrayer.slug}` : '/oraciones-por-el-trabajo'}
       />
 
       {/* Main Content */}
@@ -80,7 +80,7 @@ export default function HomeClient({ allPages }: HomeClientProps) {
                 Comienza aquí
               </h2>
               <p className="text-[var(--muted)]">
-                Las oraciones esenciales para fortalecer tu matrimonio
+                Las oraciones esenciales para tu vida laboral
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -99,7 +99,7 @@ export default function HomeClient({ allPages }: HomeClientProps) {
                 Destacadas
               </h2>
               <p className="text-[var(--muted)]">
-                Oraciones poderosas para sanar, reconciliar y restaurar tu matrimonio
+                Oraciones poderosas para prosperar, tener paz y encontrar propósito en el trabajo
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
