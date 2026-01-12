@@ -20,21 +20,21 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://REPLACE_AFTER_VERCE
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: "Oraciones por el trabajo - Pedir guía, paz y provisión en el empleo",
-  description: "Oraciones originales para pedir guía, paz, provisión y decisiones sabias en el trabajo; para el empleo diario, el desempleo y los nuevos comienzos con Dios.",
-  keywords: ["oraciones por el trabajo", "oracion para encontrar trabajo", "oracion por un nuevo empleo", "oraciones católicas para el trabajo", "oracion por estabilidad laboral"],
+  title: "Oraciones para momentos difíciles - Fe y fortaleza en la prueba",
+  description: "Oraciones y reflexiones para cuando atraviesas pruebas, cansancio o crisis; para sostener la fe, recuperar fuerzas y encontrar paz en medio de la tormenta.",
+  keywords: ["oraciones para momentos difíciles", "oracion en tiempos de prueba", "oracion para no rendirse", "oracion por fortaleza", "oracion en crisis"],
   openGraph: {
-    title: "Oraciones por el trabajo",
-    description: "Oraciones originales para pedir guía, paz, provisión y decisiones sabias en el trabajo; para el empleo diario, el desempleo y los nuevos comienzos con Dios.",
+    title: "Oraciones para momentos difíciles",
+    description: "Oraciones y reflexiones para cuando atraviesas pruebas, cansancio o crisis; para sostener la fe, recuperar fuerzas y encontrar paz en medio de la tormenta.",
     url: baseUrl,
-    siteName: "Oraciones por el trabajo",
+    siteName: "Oraciones para momentos difíciles",
     locale: "es_ES",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Oraciones por el trabajo",
-    description: "Oraciones originales para pedir guía, paz, provisión y decisiones sabias en el trabajo; para el empleo diario, el desempleo y los nuevos comienzos con Dios.",
+    title: "Oraciones para momentos difíciles",
+    description: "Oraciones y reflexiones para cuando atraviesas pruebas, cansancio o crisis; para sostener la fe, recuperar fuerzas y encontrar paz en medio de la tormenta.",
   },
 };
 

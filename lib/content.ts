@@ -36,22 +36,40 @@ function validatePage(data: any, filename: string): void {
 }
 
 export function getAllPages(): PageData[] {
-    const files = fs.readdirSync(CONTENT_DIR).filter((f) => f.endsWith(".mdx"));
-    return files.map((file) => {
-        const fullPath = path.join(CONTENT_DIR, file);
-        const raw = fs.readFileSync(fullPath, "utf-8");
-        const { data, content } = matter(raw);
+    try {
+        if (!fs.existsSync(CONTENT_DIR)) {
+            console.warn(`[Content] Directory not found: ${CONTENT_DIR}`);
+            return [];
+        }
 
-        validatePage(data, file);
+        const files = fs.readdirSync(CONTENT_DIR).filter((f) => f.endsWith(".mdx"));
 
-        return { ...(data as PageFrontmatter), content };
-    }).sort((a, b) => {
-        // Sort by updatedAt desc, then title asc
-        const dateA = new Date(a.updatedAt).getTime();
-        const dateB = new Date(b.updatedAt).getTime();
-        if (dateB !== dateA) return dateB - dateA;
-        return a.title.localeCompare(b.title);
-    });
+        const pages = files.map((file) => {
+            try {
+                const fullPath = path.join(CONTENT_DIR, file);
+                const raw = fs.readFileSync(fullPath, "utf-8");
+                const { data, content } = matter(raw);
+
+                validatePage(data, file);
+
+                return { ...(data as PageFrontmatter), content };
+            } catch (error) {
+                console.error(`[Content] Error loading ${file}:`, error);
+                return null;
+            }
+        }).filter((p): p is PageData => p !== null);
+
+        return pages.sort((a, b) => {
+            // Sort by updatedAt desc, then title asc
+            const dateA = new Date(a.updatedAt).getTime();
+            const dateB = new Date(b.updatedAt).getTime();
+            if (dateB !== dateA) return dateB - dateA;
+            return a.title.localeCompare(b.title);
+        });
+    } catch (error) {
+        console.error('[Content] Error reading pages:', error);
+        return [];
+    }
 }
 
 export function getSpiritualPages(): PageData[] {
@@ -95,10 +113,16 @@ export function getPagesByCategory(category: string): PageData[] {
 }
 
 export function getPagesBySlugs(slugs: string[]): PageData[] {
+    if (!Array.isArray(slugs) || slugs.length === 0) {
+        return [];
+    }
+
     const allPages = getSpiritualPages();
     const result: PageData[] = [];
 
     for (const slug of slugs) {
+        if (!slug || typeof slug !== 'string') continue;
+
         const page = allPages.find(p => p.slug === slug);
         if (page) {
             result.push(page);
