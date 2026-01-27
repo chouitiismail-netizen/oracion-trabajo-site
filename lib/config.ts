@@ -1,25 +1,25 @@
 // Curated content configuration for homepage sections
 
 export const START_HERE_SLUGS = [
-  'oraciones-por-el-trabajo',
-  'oracion-por-el-trabajo',
-  'oracion-antes-de-ir-al-trabajo',
-  'oracion-por-el-trabajo-diario',
-  'oracion-para-encontrar-trabajo',
-  'oracion-por-un-nuevo-empleo',
+  'oraciones-para-momentos-dificiles',
+  'oracion-para-momentos-dificiles',
+  'oracion-en-medio-de-la-prueba',
+  'oracion-para-no-rendirse',
+  'oracion-para-tener-fuerzas',
+  'oracion-para-seguir-adelante',
 ];
 
 export const FEATURED_SLUGS = [
-  'oracion-para-abrir-puertas-laborales',
-  'oracion-para-prosperar-en-el-trabajo',
-  'oracion-por-estabilidad-laboral',
-  'oracion-para-trabajar-con-paz',
-  'oracion-por-bendicion-en-el-trabajo',
-  'oracion-por-sabiduria-en-el-trabajo',
+  'oracion-para-tiempos-dificiles',
+  'oracion-cuando-todo-sale-mal',
+  'oracion-por-fortaleza-y-animo',
+  'oracion-para-confiar-en-dios-en-crisis',
+  'oracion-para-encontrar-esperanza',
+  'oracion-para-paz-en-la-tormenta',
 ];
 
 // Primary prayer for main CTA
-export const PRIMARY_PRAYER_SLUG = 'oraciones-por-el-trabajo';
+export const PRIMARY_PRAYER_SLUG = 'oraciones-para-momentos-dificiles';
 
 // Quick action categories with icons and slugs
 export interface QuickAction {
@@ -30,20 +30,20 @@ export interface QuickAction {
 }
 
 export const QUICK_ACTIONS: QuickAction[] = [
-  { id: 'nuevo-empleo', label: 'Nuevo empleo', icon: 'protection', slug: 'oracion-por-un-nuevo-empleo' },
-  { id: 'paz', label: 'Paz laboral', icon: 'trust', slug: 'oracion-para-trabajar-con-paz' },
-  { id: 'provision', label: 'Provisión', icon: 'gratitude', slug: 'oracion-por-ingresos-y-provision' },
-  { id: 'sabiduria', label: 'Sabiduría', icon: 'family', slug: 'oracion-por-sabiduria-en-el-trabajo' },
-  { id: 'desempleo', label: 'Desempleo', icon: 'anxiety', slug: 'oracion-por-el-desempleo' },
+  { id: 'fuerzas', label: 'Tener fuerzas', icon: 'protection', slug: 'oracion-para-tener-fuerzas' },
+  { id: 'esperanza', label: 'Esperanza', icon: 'trust', slug: 'oracion-para-encontrar-esperanza' },
+  { id: 'paz', label: 'Paz en crisis', icon: 'gratitude', slug: 'oracion-para-paz-en-la-tormenta' },
+  { id: 'consuelo', label: 'Consuelo', icon: 'family', slug: 'oracion-por-consuelo-y-fe' },
+  { id: 'perseverar', label: 'Perseverar', icon: 'anxiety', slug: 'oracion-para-perseverar' },
 ];
 
 // Daily verse for "Santo del día" equivalent
 export const DAILY_VERSES = [
-  { text: 'Todo lo que hagan, háganlo de corazón, como para el Señor y no para los hombres.', reference: 'Colosenses 3:23' },
-  { text: 'Encomienda al Señor tus obras, y tus proyectos se cumplirán.', reference: 'Proverbios 16:3' },
-  { text: 'El Señor bendice el trabajo honesto y prospera la obra de tus manos.', reference: 'Proverbios 10:4' },
-  { text: 'Confía en el Señor con todo tu corazón y no te apoyes en tu propia prudencia.', reference: 'Proverbios 3:5' },
-  { text: 'Sean fuertes y valientes. No tengan miedo ni se amedrenten, porque el Señor su Dios irá con ustedes.', reference: 'Deuteronomio 31:6' },
+  { text: 'Aunque ande en valle de sombra de muerte, no temeré mal alguno, porque tú estarás conmigo.', reference: 'Salmos 23:4' },
+  { text: 'No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios que te esfuerzo.', reference: 'Isaías 41:10' },
+  { text: 'Jehová está cerca de los quebrantados de corazón, y salva a los contritos de espíritu.', reference: 'Salmos 34:18' },
+  { text: 'Vengan a mí todos los que están cansados y agobiados, y yo les daré descanso.', reference: 'Mateo 11:28' },
+  { text: 'Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración.', reference: 'Filipenses 4:6' },
 ];
 
 export function getDailyVerse() {

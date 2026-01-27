@@ -64,10 +64,10 @@ export default function HomeClient({ allPages }: HomeClientProps) {
     <div className="min-h-screen">
       {/* Hero Section */}
       <Hero
-        title="Oraciones por el trabajo"
-        subtitle="Oraciones originales para pedir guía, paz, provisión y decisiones sabias en el trabajo; para el empleo diario, el desempleo y los nuevos comienzos con Dios"
+        title="Oraciones para momentos difíciles"
+        subtitle="Oraciones y reflexiones para cuando atraviesas pruebas, cansancio o crisis; para sostener la fe, recuperar fuerzas y encontrar paz en medio de la tormenta"
         ctaText="Comenzar a orar"
-        ctaHref={primaryPrayer ? `/${primaryPrayer.slug}` : '/oraciones-por-el-trabajo'}
+        ctaHref={primaryPrayer ? `/${primaryPrayer.slug}` : '/oraciones-para-momentos-dificiles'}
       />
 
       {/* Main Content */}
@@ -80,7 +80,7 @@ export default function HomeClient({ allPages }: HomeClientProps) {
                 Comienza aquí
               </h2>
               <p className="text-[var(--muted)]">
-                Las oraciones esenciales para tu vida laboral
+                Las oraciones esenciales cuando atraviesas momentos difíciles
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -99,7 +99,7 @@ export default function HomeClient({ allPages }: HomeClientProps) {
                 Destacadas
               </h2>
               <p className="text-[var(--muted)]">
-                Oraciones poderosas para prosperar, tener paz y encontrar propósito en el trabajo
+                Oraciones poderosas para recuperar fuerzas, encontrar esperanza y paz en la prueba
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

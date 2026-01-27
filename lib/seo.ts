@@ -1,8 +1,8 @@
 // SEO helper functions for JSON-LD structured data
 import type { PageData } from './content';
 
-const SITE_NAME = 'Oraciones por el trabajo';
-const SITE_DESCRIPTION = 'Oraciones originales para pedir guía, paz, provisión y decisiones sabias en el trabajo; para el empleo diario, el desempleo y los nuevos comienzos con Dios.';
+const SITE_NAME = 'Oraciones para momentos difíciles';
+const SITE_DESCRIPTION = 'Oraciones y reflexiones para cuando atraviesas pruebas, cansancio o crisis; para sostener la fe, recuperar fuerzas y encontrar paz en medio de la tormenta.';
 
 export function getBaseUrl(): string {
   return process.env.NEXT_PUBLIC_SITE_URL || 'https://REPLACE_AFTER_VERCEL.vercel.app';
