@@ -20,9 +20,29 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://REPLACE_AFTER_VERCE
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
-  title: "Oraciones por el trabajo - Pedir guía, paz y provisión en el empleo",
+  title: {
+    default: "Oraciones por el trabajo - Pedir guía, paz y provisión en el empleo",
+    template: "%s | Oraciones por el trabajo",
+  },
   description: "Oraciones originales para pedir guía, paz, provisión y decisiones sabias en el trabajo; para el empleo diario, el desempleo y los nuevos comienzos con Dios.",
   keywords: ["oraciones por el trabajo", "oracion para encontrar trabajo", "oracion por un nuevo empleo", "oraciones católicas para el trabajo", "oracion por estabilidad laboral"],
+  authors: [{ name: "Oraciones por el trabajo" }],
+  creator: "Oraciones por el trabajo",
+  publisher: "Oraciones por el trabajo",
+  alternates: {
+    canonical: baseUrl,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   openGraph: {
     title: "Oraciones por el trabajo",
     description: "Oraciones originales para pedir guía, paz, provisión y decisiones sabias en el trabajo; para el empleo diario, el desempleo y los nuevos comienzos con Dios.",
@@ -35,6 +55,12 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Oraciones por el trabajo",
     description: "Oraciones originales para pedir guía, paz, provisión y decisiones sabias en el trabajo; para el empleo diario, el desempleo y los nuevos comienzos con Dios.",
+    creator: "@jesuscontigo",
+  },
+  verification: {
+    // Add verification codes when available
+    // google: 'verification-code',
+    // yandex: 'verification-code',
   },
 };
 

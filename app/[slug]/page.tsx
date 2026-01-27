@@ -2,8 +2,10 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getAllPages, getPageBySlug, getRelatedSpiritualPages } from '../../lib/content';
+import { generateArticlePageSchemas } from '../../lib/seo';
 import Container from '../../components/ui/Container';
 import Card from '../../components/ui/Card';
+import JsonLd from '../../components/JsonLd';
 
 export async function generateStaticParams() {
     return getAllPages().map((p) => ({ slug: p.slug }));
@@ -62,7 +64,12 @@ export default async function ArticlePage({
     // Parse content sections
     const sections = parseContent(page.content);
 
+    // Generate JSON-LD schemas (empty for legal pages)
+    const schemas = generateArticlePageSchemas(page);
+
     return (
+        <>
+        {schemas.length > 0 && <JsonLd data={schemas} />}
         <div className="min-h-screen pb-8">
             <Container maxWidth="md" className="pt-6 space-y-6">
                 {/* Breadcrumb - only for spiritual pages */}
@@ -159,6 +166,7 @@ export default async function ArticlePage({
                 </div>
             </Container>
         </div>
+        </>
     );
 }
 

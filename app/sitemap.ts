@@ -5,11 +5,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://REPLACE_AFTER_VERCEL.vercel.app";
     const pages = getAllPages();
 
+    const pageEntries: MetadataRoute.Sitemap = pages.map((p) => ({
+        url: `${baseUrl}/${p.slug}`,
+        lastModified: new Date(p.updatedAt),
+        changeFrequency: (p.category === 'legal' ? 'yearly' : 'monthly') as 'yearly' | 'monthly',
+        priority: p.category === 'legal' ? 0.3 : 0.8,
+    }));
+
     return [
-        { url: baseUrl, lastModified: new Date() },
-        ...pages.map((p) => ({
-            url: `${baseUrl}/${p.slug}`,
-            lastModified: new Date(p.updatedAt),
-        })),
+        {
+            url: baseUrl,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 1.0,
+        },
+        ...pageEntries,
     ];
 }
